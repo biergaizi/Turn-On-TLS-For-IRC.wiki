@@ -1,0 +1,17 @@
+由于历史原因，大多数 IRC 客户端在连接服务器时使用的是明文连接，这意味着任何一个位于你和服务器之间的人，都可以监控聊天室中的所有内容。而且，由于许多 IRC 提供昵称注册功能，你的密码也处于危险之中。此外，某些防火墙还会在特定关键词出现时，掐断 IRC 连接。非加密的连接是对安全、自由和隐私的威胁，有必要启用加密连接。
+
+本文介绍如何加密连接到 Freenode。
+
+## HexChat ##
+
+首先打开 HexChat 的服务器连接设置，编辑 Freenode 的配置。
+
+![HexChat 的服务器选择窗口](https://orz.chat/imgs/tls/hexchat/tls1.png)
+
+将最上方的服务器列表清空，修改为 `irc.freenode.net/+7000`。同时勾选 **Use SSL for all the servers on this network**。`7000` 的意思是，使用端口 `7000` 连接到 IRC，IRC 的默认端口常常会被各种防火墙屏蔽，`7000` 端口则好用得多。
+
+![HexChat 的服务器编辑窗口](https://orz.chat/imgs/tls/hexchat/tls2.png)
+
+关闭设置窗口，重启 HexChat 客户端，再次连接时，如果配置正确就可以聊天了。连接时会看到 TLS 的握手信息。
+
+![HexChat 加密连接服务器的握手信息](https://orz.chat/imgs/tls/hexchat/tls3.png)
