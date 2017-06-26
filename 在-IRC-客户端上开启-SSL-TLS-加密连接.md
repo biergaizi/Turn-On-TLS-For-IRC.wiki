@@ -16,6 +16,22 @@
 
 ![HexChat 加密连接服务器的握手信息](https://orz.chat/imgs/tls/hexchat/tls3.png)
 
+## Konversation ##
+
+首先打开 Konversation 的服务器连接窗口，编辑 Freenode 的配置。
+
+![Konversation 的服务器选择窗口](https://orz.chat/imgs/tls/konversation/tls1.png)
+
+在弹出的连接设置中，编辑服务器列表。
+
+![Konversation 的服务器选择窗口](https://orz.chat/imgs/tls/konversation/tls2.png)
+
+将服务器域名修改为 `irc.freenode.net`，端口修改为 7000，同时勾选 **Secure Connection (SSL)**。IRC 的默认端口常常会被各种防火墙屏蔽，`7000` 端口则好用得多。
+
+![Konversation 的服务器选择窗口](https://orz.chat/imgs/tls/konversation/tls3.png)
+
+修改设置后，点击 **Ok** 按钮并关闭所有窗口。随后退出 Konversation 客户端，并重新开启。这一步很重要，否则新设置并不会生效。重启后连接服务器即可。
+
 ## irssi ##
 
 添加一个新的服务器配置即可。`-tls` 表示启用 TLS 连接，`-tls_verify` 表示验证服务器的证书。
