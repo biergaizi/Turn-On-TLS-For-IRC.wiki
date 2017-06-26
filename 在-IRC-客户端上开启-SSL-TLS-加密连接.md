@@ -20,18 +20,14 @@
 
 添加一个新的服务器配置即可。`-tls` 表示启用 TLS 连接，`-tls_verify` 表示验证服务器的证书。
 
-``
-/server add -auto -tls -tls_verify -network freenode -port 7000 irc.freenode.net
-``
+    /server add -auto -tls -tls_verify -network freenode -port 7000 irc.freenode.net
 
 ## WeeChat ##
 
 假如你的 IRC 服务器配置名叫 `freenode`，那么设置：
 
-``
-/set irc.server.freenode.addresses irc.freenode.net/7000
-/set irc.server.freenode.ssl on
-/set irc.server.freenode.ssl_verify on
-``
+    /set irc.server.freenode.addresses irc.freenode.net/7000
+    /set irc.server.freenode.ssl on
+    /set irc.server.freenode.ssl_verify on
 
 然后即可 `/connect freenode` 连接服务器。
