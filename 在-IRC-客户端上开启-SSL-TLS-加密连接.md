@@ -15,3 +15,23 @@
 关闭设置窗口，重启 HexChat 客户端，再次连接时，如果配置正确就可以聊天了。连接时会看到 TLS 的握手信息。
 
 ![HexChat 加密连接服务器的握手信息](https://orz.chat/imgs/tls/hexchat/tls3.png)
+
+## irssi ##
+
+添加一个新的服务器配置即可。`-tls` 表示启用 TLS 连接，`-tls_verify` 表示验证服务器的证书。
+
+``
+/server add -auto -tls -tls_verify -network freenode -port 7000 irc.freenode.net
+``
+
+## WeeChat ##
+
+假如你的 IRC 服务器配置名叫 `freenode`，那么设置：
+
+``
+/set irc.server.freenode.addresses irc.freenode.net/7000
+/set irc.server.freenode.ssl on
+/set irc.server.freenode.ssl_verify on
+``
+
+然后即可 `/connect freenode` 连接服务器。
