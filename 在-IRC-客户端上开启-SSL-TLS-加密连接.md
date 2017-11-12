@@ -8,7 +8,7 @@
 
 ![HexChat 的服务器选择窗口](https://orz.chat/imgs/tls/hexchat/tls1.png)
 
-将最上方的服务器列表清空，修改为 `irc.freenode.net/+7000`。同时勾选 **Use SSL for all the servers on this network**。`7000` 的意思是，使用端口 `7000` 连接到 IRC，IRC 的默认端口常常会被各种防火墙屏蔽，`7000` 端口则好用得多。
+将最上方的服务器列表清空，修改为 `irc.freenode.net/+7000`。同时勾选 **Use SSL for all the servers on this network**。`7000` 的意思是，使用端口 `7000` 连接到 IRC，IRC 的默认端口常常会被各种防火墙屏蔽，`7000` 端口则好用得多。而 `+7000` 的 `+` 则表示使用 SSL/TLS 连接。
 
 ![HexChat 的服务器编辑窗口](https://orz.chat/imgs/tls/hexchat/tls2.png)
 
